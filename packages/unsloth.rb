@@ -3,12 +3,12 @@ require 'package'
 class Unsloth < Package
   description 'Local UI to run and train LLMs and diffusion models'
   homepage 'https://unsloth.ai/'
-  version '0.1.929-beta'
+  version '0.1.935-beta'
   license 'Apache-2.0, AGPL-3.0'
   compatibility 'x86_64'
   min_glibc '2.30'
   source_url "https://github.com/unslothai/unsloth/releases/download/v#{version}/Unsloth-Desktop-Linux.AppImage"
-  source_sha256 '76d4de82107a011ae05a04deb62375ec9fdc03b9a7a39ee0887270e466c9fc19'
+  source_sha256 '8d14d0429f312a5118480e008011b5a169760c4428f4ab19d2523dbc49b54401'
 
   no_compile_needed
   no_shrink
